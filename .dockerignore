@@ -1,9 +1,1 @@
-.vs/
-.git/
-.gitignore
-**/bin/
-**/obj/
-**/.idea/
-**/.vscode/
-*.user
-*.suo
+*
